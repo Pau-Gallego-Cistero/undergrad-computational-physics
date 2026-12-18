@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Undergraduate Computational Physics Portfolio">
+<style>
+.w{fill:#2bb58a;animation:w 4s cubic-bezier(.37,0,.63,1) infinite alternate}
+.p{fill:#a49df0;animation:p 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+@keyframes w{from{transform:translateY(-18px)}to{transform:translateY(18px)}}
+@keyframes p{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+@media (prefers-reduced-motion:reduce){.w,.p{animation-play-state:paused}}
+</style>
+<rect width="840" height="220" rx="14" fill="#0f1626"/>
+<text x="420" y="58" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#f2f4fa">Undergraduate Computational Physics Portfolio</text>
+<circle class="w" cx="20" cy="120" r="5" style="animation-delay:-0.00s"/>
+<circle class="w" cx="40" cy="120" r="5" style="animation-delay:-0.51s"/>
+<circle class="w" cx="60" cy="120" r="5" style="animation-delay:-1.02s"/>
+<circle class="w" cx="80" cy="120" r="5" style="animation-delay:-1.53s"/>
+<circle class="w" cx="100" cy="120" r="5" style="animation-delay:-2.04s"/>
+<circle class="w" cx="120" cy="120" r="5" style="animation-delay:-2.55s"/>
+<circle class="w" cx="140" cy="120" r="5" style="animation-delay:-3.06s"/>
+<circle class="w" cx="160" cy="120" r="5" style="animation-delay:-3.57s"/>
+<circle class="w" cx="180" cy="120" r="5" style="animation-delay:-4.08s"/>
+<circle class="w" cx="200" cy="120" r="5" style="animation-delay:-4.59s"/>
+<circle class="w" cx="220" cy="120" r="5" style="animation-delay:-5.10s"/>
+<circle class="w" cx="240" cy="120" r="5" style="animation-delay:-5.61s"/>
+<circle class="w" cx="260" cy="120" r="5" style="animation-delay:-6.12s"/>
+<circle class="w" cx="280" cy="120" r="5" style="animation-delay:-6.63s"/>
+<circle class="w" cx="300" cy="120" r="5" style="animation-delay:-7.14s"/>
+<circle class="w" cx="320" cy="120" r="5" style="animation-delay:-7.65s"/>
+<circle class="w" cx="340" cy="120" r="5" style="animation-delay:-8.16s"/>
+<circle class="w" cx="360" cy="120" r="5" style="animation-delay:-8.67s"/>
+<circle class="w" cx="380" cy="120" r="5" style="animation-delay:-9.18s"/>
+<circle class="w" cx="400" cy="120" r="5" style="animation-delay:-9.69s"/>
+<circle class="w" cx="420" cy="120" r="5" style="animation-delay:-10.20s"/>
+<circle class="w" cx="440" cy="120" r="5" style="animation-delay:-10.71s"/>
+<circle class="w" cx="460" cy="120" r="5" style="animation-delay:-11.22s"/>
+<circle class="w" cx="480" cy="120" r="5" style="animation-delay:-11.73s"/>
+<circle class="w" cx="500" cy="120" r="5" style="animation-delay:-12.24s"/>
+<circle class="w" cx="520" cy="120" r="5" style="animation-delay:-12.75s"/>
+<circle class="w" cx="540" cy="120" r="5" style="animation-delay:-13.26s"/>
+<circle class="w" cx="560" cy="120" r="5" style="animation-delay:-13.77s"/>
+<circle class="w" cx="580" cy="120" r="5" style="animation-delay:-14.28s"/>
+<circle class="w" cx="600" cy="120" r="5" style="animation-delay:-14.79s"/>
+<circle class="w" cx="620" cy="120" r="5" style="animation-delay:-15.30s"/>
+<circle class="w" cx="640" cy="120" r="5" style="animation-delay:-15.81s"/>
+<circle class="w" cx="660" cy="120" r="5" style="animation-delay:-16.32s"/>
+<circle class="w" cx="680" cy="120" r="5" style="animation-delay:-16.83s"/>
+<circle class="w" cx="700" cy="120" r="5" style="animation-delay:-17.34s"/>
+<circle class="w" cx="720" cy="120" r="5" style="animation-delay:-17.85s"/>
+<circle class="w" cx="740" cy="120" r="5" style="animation-delay:-18.36s"/>
+<circle class="w" cx="760" cy="120" r="5" style="animation-delay:-18.87s"/>
+<circle class="w" cx="780" cy="120" r="5" style="animation-delay:-19.38s"/>
+<circle class="w" cx="800" cy="120" r="5" style="animation-delay:-19.89s"/>
+<circle class="w" cx="820" cy="120" r="5" style="animation-delay:-20.40s"/>
+<circle class="p" cx="22.0" cy="172" r="2.5" style="--d:94.4px"/>
+<circle class="p" cx="35.5" cy="186" r="2.5" style="--d:83.6px"/>
+<circle class="p" cx="49.0" cy="200" r="2.5" style="--d:72.8px"/>
+<circle class="p" cx="62.5" cy="179" r="2.5" style="--d:62.0px"/>
+<circle class="p" cx="76.0" cy="193" r="2.5" style="--d:51.2px"/>
+<circle class="p" cx="89.5" cy="172" r="2.5" style="--d:40.4px"/>
+<circle class="p" cx="103.0" cy="186" r="2.5" style="--d:29.6px"/>
+<circle class="p" cx="116.5" cy="200" r="2.5" style="--d:18.8px"/>
+<circle class="p" cx="130.0" cy="179" r="2.5" style="--d:8.0px"/>
+<circle class="p" cx="143.5" cy="193" r="2.5" style="--d:-2.8px"/>
+<circle class="p" cx="157.0" cy="172" r="2.5" style="--d:-13.6px"/>
+<circle class="p" cx="170.5" cy="186" r="2.5" style="--d:-24.4px"/>
+<circle class="p" cx="184.0" cy="200" r="2.5" style="--d:-35.2px"/>
+<circle class="p" cx="197.5" cy="179" r="2.5" style="--d:-46.0px"/>
+<circle class="p" cx="211.0" cy="193" r="2.5" style="--d:-56.8px"/>
+<circle class="p" cx="224.5" cy="172" r="2.5" style="--d:-67.6px"/>
+<circle class="p" cx="238.0" cy="186" r="2.5" style="--d:-78.4px"/>
+<circle class="p" cx="251.5" cy="200" r="2.5" style="--d:-89.2px"/>
+<circle class="p" cx="265.0" cy="179" r="2.5" style="--d:-100.0px"/>
+<circle class="p" cx="278.5" cy="193" r="2.5" style="--d:-110.8px"/>
+<circle class="p" cx="292.0" cy="172" r="2.5" style="--d:102.4px"/>
+<circle class="p" cx="305.5" cy="186" r="2.5" style="--d:91.6px"/>
+<circle class="p" cx="319.0" cy="200" r="2.5" style="--d:80.8px"/>
+<circle class="p" cx="332.5" cy="179" r="2.5" style="--d:70.0px"/>
+<circle class="p" cx="346.0" cy="193" r="2.5" style="--d:59.2px"/>
+<circle class="p" cx="359.5" cy="172" r="2.5" style="--d:48.4px"/>
+<circle class="p" cx="373.0" cy="186" r="2.5" style="--d:37.6px"/>
+<circle class="p" cx="386.5" cy="200" r="2.5" style="--d:26.8px"/>
+<circle class="p" cx="400.0" cy="179" r="2.5" style="--d:16.0px"/>
+<circle class="p" cx="413.5" cy="193" r="2.5" style="--d:5.2px"/>
+<circle class="p" cx="427.0" cy="172" r="2.5" style="--d:-5.6px"/>
+<circle class="p" cx="440.5" cy="186" r="2.5" style="--d:-16.4px"/>
+<circle class="p" cx="454.0" cy="200" r="2.5" style="--d:-27.2px"/>
+<circle class="p" cx="467.5" cy="179" r="2.5" style="--d:-38.0px"/>
+<circle class="p" cx="481.0" cy="193" r="2.5" style="--d:-48.8px"/>
+<circle class="p" cx="494.5" cy="172" r="2.5" style="--d:-59.6px"/>
+<circle class="p" cx="508.0" cy="186" r="2.5" style="--d:-70.4px"/>
+<circle class="p" cx="521.5" cy="200" r="2.5" style="--d:-81.2px"/>
+<circle class="p" cx="535.0" cy="179" r="2.5" style="--d:-92.0px"/>
+<circle class="p" cx="548.5" cy="193" r="2.5" style="--d:-102.8px"/>
+<circle class="p" cx="562.0" cy="172" r="2.5" style="--d:110.4px"/>
+<circle class="p" cx="575.5" cy="186" r="2.5" style="--d:99.6px"/>
+<circle class="p" cx="589.0" cy="200" r="2.5" style="--d:88.8px"/>
+<circle class="p" cx="602.5" cy="179" r="2.5" style="--d:78.0px"/>
+<circle class="p" cx="616.0" cy="193" r="2.5" style="--d:67.2px"/>
+<circle class="p" cx="629.5" cy="172" r="2.5" style="--d:56.4px"/>
+<circle class="p" cx="643.0" cy="186" r="2.5" style="--d:45.6px"/>
+<circle class="p" cx="656.5" cy="200" r="2.5" style="--d:34.8px"/>
+<circle class="p" cx="670.0" cy="179" r="2.5" style="--d:24.0px"/>
+<circle class="p" cx="683.5" cy="193" r="2.5" style="--d:13.2px"/>
+<circle class="p" cx="697.0" cy="172" r="2.5" style="--d:2.4px"/>
+<circle class="p" cx="710.5" cy="186" r="2.5" style="--d:-8.4px"/>
+<circle class="p" cx="724.0" cy="200" r="2.5" style="--d:-19.2px"/>
+<circle class="p" cx="737.5" cy="179" r="2.5" style="--d:-30.0px"/>
+<circle class="p" cx="751.0" cy="193" r="2.5" style="--d:-40.8px"/>
+<circle class="p" cx="764.5" cy="172" r="2.5" style="--d:-51.6px"/>
+<circle class="p" cx="778.0" cy="186" r="2.5" style="--d:-62.4px"/>
+<circle class="p" cx="791.5" cy="200" r="2.5" style="--d:-73.2px"/>
+<circle class="p" cx="805.0" cy="179" r="2.5" style="--d:-84.0px"/>
+<circle class="p" cx="818.5" cy="193" r="2.5" style="--d:-94.8px"/>
+</svg>

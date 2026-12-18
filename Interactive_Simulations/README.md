@@ -4,8 +4,8 @@ A space dedicated to real-time interactive physics, game-loop architecture, and 
 
 | Project | What it simulates | Built with |
 | :--- | :--- | :--- |
-| **[🌊 1D Wave Propagation Simulator](./NetLogo_Wave_Simulator/)** | Waves and resonance on a string of coupled oscillators | NetLogo |
 | **[🕹️ Classic Pong](./Pong.py)** | Real-time 2D motion and elastic collisions | Python, `pygame` |
+| **[🌊 1D Wave Propagation Simulator](./NetLogo_Wave_Simulator/)** | Waves and resonance on a string of coupled oscillators | NetLogo |
 
 ---
 

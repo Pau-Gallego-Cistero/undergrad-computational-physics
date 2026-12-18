@@ -32,7 +32,7 @@ By tweaking the GUI sliders, the system can reach different steady states and re
 
 ## Running the Simulation
 1. Download and install [NetLogo](https://ccl.northwestern.edu/netlogo/).
-2. Open `coupled_oscillators_wave.nlogo`.
+2. Open `coupled_oscillators_wave.nlogox`.
 3. Click `setup`, then `go`.
 4. Adjust the sliders in real-time to observe phase changes and damping effects.
 

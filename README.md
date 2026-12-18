@@ -2,8 +2,6 @@
   <img src="./assets/header.svg" alt="Undergraduate Computational Physics Portfolio" width="100%">
 </h1>
 
-<p align="center"><sub><em>Animated header generated with Claude Opus 5.5.</em></sub></p>
-
 A curated collection of computational physics models, numerical simulations, and theoretical exercises developed during my Physics degree, on my own and encouraged by teachers.
 
 This repository highlights the application of numerical methods to solve problems in cosmology, wave propagation, and classical mechanics.

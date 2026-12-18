@@ -29,9 +29,6 @@ dt = 0.01
 
 fig, axs = plt.subplots(1, 3, figsize=(15, 5), sharey=True)
 
-# Creamos una figura con 1 fila y 3 columnas
-fig, axs = plt.subplots(1, 3, figsize=(15, 5), sharey=True)
-
 
 momentos = [t0, 5, 10] 
 

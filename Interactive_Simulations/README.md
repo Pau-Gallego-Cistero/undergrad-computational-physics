@@ -2,6 +2,26 @@
 
 A space dedicated to real-time interactive physics, game-loop architecture, and agent-based computational modeling.
 
+| Project | What it simulates | Built with |
+| :--- | :--- | :--- |
+| **[🌊 1D Wave Propagation Simulator](./NetLogo_Wave_Simulator/)** | Waves and resonance on a string of coupled oscillators | NetLogo |
+| **[🕹️ Classic Pong](./Pong.py)** | Real-time 2D motion and elastic collisions | Python, `pygame` |
+
+---
+
+## 🌊 1D Wave Propagation Simulator (Coupled Oscillators)
+
+An agent-based simulation of wave propagation in a 1D elastic medium, developed using **NetLogo**. Instead of using traditional array iterations to solve the wave equation, this model uses individual agents acting as coupled harmonic oscillators to visually simulate a physical string and resonance patterns.
+
+**Key Concepts:** Agent-Based Modeling (ABM), Coupled Oscillators, Driven Harmonic Motion, Damping.
+
+### How to Run the Simulation
+1. Open `coupled_oscillators_wave.nlogox` in NetLogo.
+2. Click **setup**, then **go**.
+3. Move the friction, frequency and amplitude sliders to see how the wave changes.
+
+📂 **[Click here to view the project details, parameter configurations, and source code](./NetLogo_Wave_Simulator/)**
+
 ---
 
 ## 🕹️ Classic Pong: Real-Time 2D Kinematics Engine
@@ -33,13 +53,3 @@ Driven by curiosity to explore the `pygame` library, this project was developed 
    ```bash
    python Pong.py
    ```
-
----
-
-## 🌊 1D Wave Propagation Simulator (Coupled Oscillators)
-
-An agent-based simulation of wave propagation in a 1D elastic medium, developed using **NetLogo**. Instead of using traditional array iterations to solve the wave equation, this model uses individual agents acting as coupled harmonic oscillators to visually simulate a physical string and resonance patterns.
-
-**Key Concepts:** Agent-Based Modeling (ABM), Coupled Oscillators, Driven Harmonic Motion, Damping.
-
-📂 **[Click here to view the project details, parameter configurations, and source code](./NetLogo_Wave_Simulator/)**

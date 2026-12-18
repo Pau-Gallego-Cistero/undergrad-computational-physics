@@ -2,14 +2,14 @@
 
 A curated collection of computational physics models, numerical simulations, and theoretical exercises developed during my Physics degree, on my own and encouraged by teachers.
 
-This repository highlights the application of numerical methods to solve problems in quantum mechanics, wave optics, statistical mechanics, and classical dynamics.
+This repository highlights the application of numerical methods to solve problems in cosmology, wave propagation, and classical mechanics.
 
 ---
 
 ## Languages & Tools
 * **Python**
 * **NetLogo** (Agent-Based Modeling)
-* **Core Topics:** Wave Propagation, Differential Equations, Coupled Oscillator, Monte Carlo Methods
+* **Core Topics:** Wave Propagation, Differential Equations, Coupled Oscillators
 
 ---
 
@@ -21,4 +21,4 @@ This repository highlights the application of numerical methods to solve problem
 | **[🎮 Interactive_Simulations](./Interactive_Simulations/)** | 2D kinematic engine (Pong), **1D Wave Propagation (NetLogo)** | Real-time elastic collisions, **Agent-based modeling for coupled oscillators**, discrete time-stepping |
 
 ---
-*Each directory contains source code, mathematical background, and graphical outputs.*
+*Each directory contains its source code and a README explaining how it works. The cosmology folder also includes a PDF report.*

@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="./assets/header.svg" alt="Undergraduate Computational Physics Portfolio" width="100%">
-</h1>
+# Undergraduate Computational Physics Portfolio
 
 A curated collection of computational physics models, numerical simulations, and theoretical exercises developed during my Physics degree, on my own and encouraged by teachers.
 
